@@ -3,7 +3,7 @@
 Junior sysadmin and security engineer. I build AD, detection and auth labs, break them, and document what failed.
 IT Support Technician at Circet Maroc (Casablanca).
 
-**Open to:** Junior Sysadmin, IT Operations N2, SOC Analyst L1 · Casablanca, or UK with visa sponsorship.
+**Open to:** Junior Sysadmin, IT Operations N2, SOC Analyst L1 · Casablanca or international (open to relocation and visa sponsorship).
 
 ## At work (since October 2025)
 
